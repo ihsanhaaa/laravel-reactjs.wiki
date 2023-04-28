@@ -21,6 +21,8 @@ buat project laravel seperti biasa, `composer create-project laravel/laravel:^9.
 
 `php artisan make:seeder PostSeeder`
 
+`php artisan make:factory Post`
+
 `php artisan db:seed --class=PostSeeder`
 
 
