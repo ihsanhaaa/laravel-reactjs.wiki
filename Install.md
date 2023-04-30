@@ -27,8 +27,16 @@ buat project laravel seperti biasa, `composer create-project laravel/laravel:^9.
 
 `php artisan db:seed --class=PostSeeder`
 
+# Set alert/flash message
+
+go to https://inertiajs.com/shared-data, to find **Flash messages**
+
+open vsc, press ctrl + shift + p and find file **HandleInertiaRequests**
 
 
+
+
+***
 
 
 
