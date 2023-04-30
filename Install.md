@@ -12,6 +12,8 @@ buat project laravel seperti biasa, `composer create-project laravel/laravel:^9.
  
 `php artisan migrate`
 
+`npm install @inertiajs/inertia`
+
 `npm install`
 
 `npm run dev`
